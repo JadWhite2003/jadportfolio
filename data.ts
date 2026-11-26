@@ -46,7 +46,7 @@ export const projects = [
     {
         title: "Textyphus (WIP)",
         description: "A small application that stores frequently used text and allows users to quickly insert them into any application with a hotkey",
-        image: "/images/placeholder.png",
+        image: "/images/textyphus.png",
         technologies: ["React", "Nextjs", "TailwindCSS", "Tauri", "TypeScript", "GPT-4o-mini"],
         github: "https://github.com/JadWhite2003",
         demo: "https://github.com/JadWhite2003",
